@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>My Study Space</h1>
+        <p>Organise your studies. Stay productive.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tasks">My Tasks</a>
+        <a href="#subjects">My Subjects</a>
+        <a href="#timer">Study Timer</a>
+        <a href="#calendar">Calendar</a>
+    </nav>
+
+    <main>
+
+        <!-- WELCOME -->
+        <section id="welcome">
+            <h2>Welcome Back!</h2>
+            <p>Plan your day, stay focused and achieve your goals.</p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="overview">
+
+            <h2>Dashboard Overview</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Subjects</h3>
+                    <p id="totalSubjects">0</p>
+                </div>
+
+            </div>
+
+            <div class="progress-section">
+                <h3>Overall Progress</h3>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <p id="progressText">0% completed</p>
+            </div>
+
+        </section>
+
+        <!-- TASKS -->
+        <section id="tasks">
+
+            <h2>My Tasks</h2>
+
+            <div class="task-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task"
+                >
+
+                <select id="taskPriority">
+                    <option value="High">High Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <input type="date" id="taskDueDate">
+
+                <select id="taskSubject">
+                    <option value="">No Subject</option>
+                </select>
+
+                <button id="addTaskBtn">Add Task</button>
+
+            </div>
+
+            <!-- SEARCH -->
+            <div class="task-search">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search tasks..."
+                >
+            </div>
+
+            <!-- FILTERS -->
+            <div class="task-filters">
+
+                <select id="priorityFilter">
+                    <option value="All">All Priorities</option>
+                    <option value="High">High Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <select id="statusFilter">
+                    <option value="All">All Tasks</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+            </div>
+
+            <!-- TASK LIST -->
+            <div id="taskList"></div>
+
+        </section>
+
+        <!-- SUBJECTS -->
+        <section id="subjects">
+
+            <h2>My Subjects</h2>
+
+            <div class="subject-input">
+
+                <input
+                    type="text"
+                    id="subjectInput"
+                    placeholder="Enter subject name"
+                >
+
+                <button id="addSubjectBtn">Add Subject</button>
+
+            </div>
+
+            <div id="subjectList"></div>
+
+        </section>
+
+        <!-- STUDY TIMER -->
+        <section id="timer">
+
+            <h2>Study Timer</h2>
+
+            <p>Focus on one task at a time.</p>
+
+            <div class="timer-display">
+                <h3 id="timerDisplay">25:00</h3>
+            </div>
+
+            <div class="timer-controls">
+                <button id="startTimerBtn">Start</button>
+                <button id="pauseTimerBtn">Pause</button>
+                <button id="resetTimerBtn">Reset</button>
+            </div>
+
+            <p id="timerStatus">Ready to focus?</p>
+
+        </section>
+
+        <!-- CALENDAR / UPCOMING DEADLINES -->
+        <section id="calendar">
+
+            <h2>Upcoming Deadlines</h2>
+
+            <p>Tasks with due dates will appear here.</p>
+
+            <div id="calendarList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Study Space | Stay Focused. Keep Growing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
